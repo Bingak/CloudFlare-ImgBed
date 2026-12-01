@@ -18,7 +18,7 @@ try {
         return stdout.trim();
     };
     const resolvedCommit = commit || await commitFromGit();
-    const isDirty = dirty || (commit ? 'false' : undefined);
+    const isDirty = dirty || 'false';
     const buildInfo = await createBuildInfo({
         root,
         commit: resolvedCommit,
