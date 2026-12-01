@@ -7,6 +7,7 @@
     "deploy/profiles/*"
   ],
   "scripts": {
+    "build": "node .github/workflows/scripts/pages-build.mjs",
     "build:info": "node .github/workflows/scripts/build-info.mjs --write-manifest",
     "ci-test": "concurrently --kill-others \"npm start\" \"wait-on http://localhost:8080 && mocha\"",
     "ci-test:docker": "concurrently --kill-others \"npm run start:docker\" \"wait-on http://localhost:8080 && mocha\"",
